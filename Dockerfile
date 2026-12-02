@@ -2,7 +2,7 @@
 
 # Upstream commit to build (https://github.com/rwestergren/cronometer-api-mcp).
 # Bumped automatically by .github/workflows/update-upstream.yml.
-ARG CRONOMETER_API_MCP_REF=c059c962d1b7c133f2a470662d83244fdb38b8b9
+ARG CRONOMETER_API_MCP_REF=8a1c44268bea592c06595bf15414b09a58f45241
 
 # Base image: supercorp/supergateway:uvx (Alpine + Node 20 + uv). Pinned by
 # digest, copied from upstream's Dockerfile; Dependabot tracks it.
